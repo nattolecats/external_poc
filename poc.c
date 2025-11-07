@@ -41,16 +41,16 @@
 // data from `pahole` on my own build with the same .config
 
 #define OFFSET__task_struct__thread_info__flags 0
-#define OFFSET__task_struct__mm 0x538
-#define OFFSET__task_struct__cred 0x798
-#define OFFSET__mm_struct__user_ns 0x2F0
+#define OFFSET__task_struct__mm 0x548
+#define OFFSET__task_struct__cred 0x7B0
+#define OFFSET__mm_struct__user_ns 0x300
 #define OFFSET__uts_namespace__name__version 0xc7
 // SYMBOL_* are relative to _head; data from /proc/kallsyms on userdebug
-#define SYMBOL__init_user_ns 0x1BA25D8 
-#define SYMBOL__init_task 0x1B96000 
-#define SYMBOL__init_uts_ns 0x1B95DC0
+#define SYMBOL__init_user_ns 0x1B9EAC0
+#define SYMBOL__init_task 0x1B94ED0
+#define SYMBOL__init_uts_ns 0x1B94CC0
 
-#define SYMBOL__selinux_enforcing 0x1D62000  // Grant: recovered using droidimg+miasm
+#define SYMBOL__selinux_enforcing 0x1D77D2C  // Grant: recovered using droidimg+miasm
 
 void hexdump_memory(unsigned char *buf, size_t byte_count) {
   unsigned long byte_offset_start = 0;
