@@ -1,0 +1,7 @@
+cc_binary {
+    name: "poc",
+    srcs: ["poc.c"],
+    compile_multilib: "64",
+    stl: "none",
+    min_sdk_version: "21",
+}
